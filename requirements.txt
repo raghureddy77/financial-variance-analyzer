@@ -1,0 +1,8 @@
+streamlit>=1.35.0
+pandas
+openpyxl
+python-pptx
+reportlab
+python-dotenv
+plotly
+anthropic          # optional — app falls back gracefully if not installed
